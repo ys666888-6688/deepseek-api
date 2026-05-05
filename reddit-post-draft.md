@@ -34,7 +34,7 @@ So I built a solution: **deepseekapi.com** — a straightforward API gateway tha
 
 📧 Drop me an email if interested: deepseekapi@proton.me
 
-Or ⭐ the GitHub repo (coming online soon): github.com/deepseekapi/deepseek-api
+Or ⭐ the GitHub repo (coming online soon): github.com/ys666888-6688/deepseek-api
 
 ---
 
