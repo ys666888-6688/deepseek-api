@@ -4,7 +4,6 @@
 
 [![Model](https://img.shields.io/badge/Model-DeepSeek%20V4%20Pro-blue)](https://deepseek.com)
 [![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)]()
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
@@ -64,7 +63,7 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key="your-key-here",
-    base_url="https://api.deepseekapi.com/v1"  # our endpoint
+    base_url="https://api.deepseekapi.com/v1"
 )
 
 response = client.chat.completions.create(
@@ -90,15 +89,17 @@ print(response.choices[0].message.content)
 
 ---
 
-## 🚀 Join the Waitlist — Get Early Access
+## 🚀 Get Early Access — Join the Waitlist
 
-**We're launching in test mode now.** First 50 signups get **launch pricing locked in forever**.
+We're launching soon. First 50 signups get **launch pricing locked in forever**.
 
-### How to join:
+### Two ways to join:
 
-⭐ **Star this repo** + 📧 **Drop your email in [Issues → Waitlist](https://github.com/deepseekapi/deepseek-api/issues/1)**
+📧 **Email:** [deepseekapi@proton.me](mailto:deepseekapi@proton.me?subject=Waitlist%3A%20Early%20Access&body=Please%20add%20me%20to%20the%20waitlist.%20I%27m%20interested%20in%3A%0A-%20Plan%3A%20%5BStarter%20%2F%20Builder%20%2F%20Launch%5D%0A-%20Use%20case%3A%20%5Bbrief%20description%5D)
 
-We'll email you a private checkout link as soon as we launch. No spam. One email.
+⭐ **Star this repo** to get notified when we launch
+
+We reply within 24 hours with a private checkout link. No spam. One email.
 
 ---
 
@@ -123,7 +124,7 @@ You → api.deepseekapi.com/v1 (EU Frankfurt)
 ## FAQ
 
 **Q: Is this official DeepSeek?**
-A: No — we're an independent API provider. We purchase DeepSeek API access and resell it to developers who can't access it directly. Like buying AWS credits from a reseller.
+A: No — we're an independent API provider. We purchase DeepSeek API access and resell it to developers who can't access it directly. Think of it like buying AWS credits from a reseller.
 
 **Q: What if DeepSeek goes down?**
 A: We monitor DeepSeek's API status and have fallback routing. Your API key works as long as our service is up.
@@ -134,11 +135,14 @@ A: Absolutely. The Launch plan is designed for production workloads.
 **Q: Refund policy?**
 A: 14-day money-back guarantee. Unused tokens fully refunded.
 
+**Q: What payment methods do you accept?**
+A: Card (Visa/Mastercard) and PayPal. Processed securely through Lemon Squeezy.
+
 ---
 
 ## Status
 
-🟡 **Coming Soon** — Join the waitlist above for early access.
+🟡 **Coming Soon** — [Join the waitlist](mailto:deepseekapi@proton.me?subject=Waitlist%3A%20Early%20Access&body=Please%20add%20me%20to%20the%20waitlist.%0A%0APlan%3A%20%5BStarter%20%2F%20Builder%20%2F%20Launch%5D%0AUse%20case%3A%20%5Bbrief%20description%5D) above for early access.
 
 ---
 
