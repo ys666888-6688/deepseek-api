@@ -16,7 +16,7 @@ Like many of you, I've been frustrated watching DeepSeek V4 Pro benchmarks — i
 
 So I built a solution: **deepseekapi.com** — a straightforward API gateway that gives you DeepSeek V4 Pro access with:
 
-- ✅ Pay with any card or PayPal
+- ✅ Pay with any card or PayPal (via Lemon Squeezy)
 - ✅ OpenAI-compatible API (drop-in replacement)
 - ✅ English docs and support
 - ✅ EU servers for low latency
@@ -30,13 +30,15 @@ So I built a solution: **deepseekapi.com** — a straightforward API gateway tha
 | Builder | $29 | 40M |  
 | Launch | $79 | 120M |
 
-**Looking for 10 beta testers** — full refund after testing in exchange for honest feedback. If you're interested, comment below or DM me.
+**Launching in test mode — looking for 10 beta testers** who'll get full refund + lifetime launch pricing in exchange for honest feedback. 
 
-*GitHub: [github.com/deepseekapi/deepseek-api](https://github.com/deepseekapi/deepseek-api)*
+📧 Drop me an email if interested: deepseekapi@proton.me
+
+Or ⭐ the GitHub repo (coming online soon): github.com/deepseekapi/deepseek-api
 
 ---
 
-## 备选标题（轮换测试）
+## 备用标题（轮换测试）
 
 1. "PSA: DeepSeek V4 Pro (GPT-4o level) is now accessible without a Chinese phone number"
 2. "I got tired of waiting for DeepSeek to accept international users, so I built a gateway"
@@ -48,34 +50,19 @@ So I built a solution: **deepseekapi.com** — a straightforward API gateway tha
 
 ### Q: "This is just a reseller, why should I trust you?"
 
-A: Fair question. You're right — we're a reseller, not DeepSeek themselves. Here's why it works:
-- You get exactly the same model (DeepSeek V4 Pro) through an OpenAI-compatible endpoint
-- We handle the Chinese registration, payment, and infrastructure headaches
-- Your prompts are never logged — privacy-first
-- EU-hosted, GDPR-compliant
-- 14-day refund policy, no questions asked
+Fair question. We're a reseller, not DeepSeek themselves. We handle the Chinese registration, payment, and infrastructure so you don't have to. Your prompts are never logged (privacy-first), EU-hosted, GDPR-compliant. 14-day refund policy, no questions asked.
 
-Think of it like buying AWS credits from a reseller. Same service, easier access.
+### Q: "What's your price vs OpenRouter?"
 
-### Q: "What's your price per million tokens vs OpenRouter?"
-
-A: OpenRouter lists DeepSeek V4 Pro at $0.43/$0.87 per M tokens input/output (they price at cost). Our Starter plan works out to $0.90/M tokens on average.
-
-**We're not competing on price-per-token.** We're competing on:
-- No subscription — one-time purchase
-- Instant access (OpenRouter sometimes has availability issues with V4 Pro)
-- English support and docs
-- Simpler pricing (no confusing token math)
-
-If you're optimizing for raw token cost, OpenRouter is great. If you want the simplest way to try DeepSeek V4 Pro with an actual working API and English docs, that's us.
+OpenRouter: $0.43/$0.87 per M tokens (at cost). Our Starter: $0.90/M. **We're not competing on per-token price.** We're competing on one-time purchase (no subscription), guaranteed availability, and English support. If you want the absolute lowest per-token cost, OpenRouter is great. If you want the simplest way to try DeepSeek V4 Pro with a working API and docs, that's us.
 
 ### Q: "What happens when DeepSeek changes their API terms?"
 
-A: We monitor DeepSeek's terms and API changes closely. Our business is designed around a margin that can absorb reasonable price changes. In the unlikely event that DeepSeek blocks reseller access entirely, we'll refund all unused credits.
+We monitor DeepSeek's terms closely. Our margin can absorb reasonable price changes. In the unlikely event of blocked access, we refund all unused credits.
 
 ### Q: "Can I use the official OpenAI Python SDK?"
 
-A: Yes — just change `base_url` to our endpoint:
+Yes — just change `base_url`:
 
 ```python
 from openai import OpenAI
@@ -85,33 +72,26 @@ client = OpenAI(
 )
 ```
 
-Everything else stays the same. Works with LangChain, LiteLLM, etc.
-
-### Q: "Is V3 available too? R1?"
-
-A: Starting with V4 Pro as our core product. V3 and R1 coming as add-ons if there's demand.
+Works with LangChain, LiteLLM, etc.
 
 ---
 
-## 发布时间建议
+## 发布时间
 
-- **最佳窗口**: 周二到周四，美东时间 9-11 AM（北京时间 9-11 PM）
-- **避免**: 周五晚、周末（流量低）
-- **首次测试**: 今晚 10 PM（北京时间）= 美东 10 AM
+- **最佳**: 周二到周四，美东 9-11 AM = 北京时间 9-11 PM
+- **今晚** 10 PM 北京时间 = 美东 10 AM ✅
 
 ## 发布前 Checklist
 
-- [x] README 写好
-- [ ] GitHub 仓库创建 + push
-- [ ] 加入 waitlist Issue
-- [ ] 准备 3 条不同风格的评论（测试哪条效果好）
-- [ ] 确认今天可以发
-
----
+- [x] README 定稿
+- [x] 定价确定 ($9/$29/$79)
+- [x] Reddit 草稿完成
+- [ ] GitHub 仓库上线
+- [ ] 发帖
 
 ## 风险控制
 
-- **不要提"官方合作"** — 明确说是 reseller
-- **不要攻击 DeepSeek** — 说"他们专注中国市场，我们服务国际用户"
-- **回复语气** — helpful, transparent, not defensive
-- **如果帖子被删** — 换标题重新发，r/LocalLLaMA 对 indie 项目宽容度较高
+- ❌ 不说是"官方合作" → 明确说 reseller
+- ❌ 不攻击 DeepSeek → "他们专注中国市场"
+- ✅ 语气: helpful, transparent
+- ✅ 如果帖被删 → 换标题重发
