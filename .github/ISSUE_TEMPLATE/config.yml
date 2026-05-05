@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📧 Email Waitlist
+    url: mailto:deepseekapi@proton.me?subject=Waitlist%3A%20Early%20Access
+    about: Prefer email? Send us a message to join the waitlist.

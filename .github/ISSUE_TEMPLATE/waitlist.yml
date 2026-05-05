@@ -1,0 +1,43 @@
+name: 🚀 Join Waitlist
+description: Sign up for early access to DeepSeek V4 Pro API
+title: "Waitlist: [your use case]"
+labels: ["waitlist"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Thanks for your interest! 🎉
+        Fill this out to join the early access waitlist. First 50 signups get launch pricing locked in forever.
+  - type: input
+    id: email
+    attributes:
+      label: Email
+      description: Where should we send your private checkout link?
+      placeholder: you@example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Which plan are you interested in?
+      options:
+        - Starter ($9 / 10M tokens)
+        - Builder ($29 / 40M tokens)
+        - Launch ($79 / 120M tokens)
+        - Not sure yet
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What do you plan to use it for?
+      placeholder: e.g., building a coding assistant, content generation, research...
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Quick confirmation
+      options:
+        - label: I understand this is an independent API provider (not official DeepSeek)
+          required: true

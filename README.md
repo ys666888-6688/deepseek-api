@@ -2,8 +2,12 @@
 
 > **GPT-4o level AI at 1/5 the price. No Chinese phone number required.**
 
-[![Model](https://img.shields.io/badge/Model-DeepSeek%20V4%20Pro-blue)](https://deepseek.com)
-[![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)]()
+[![Model](https://img.shields.io/badge/Model-DeepSeek%20V4%20Pro-4B32C3?style=flat-square&logo=deepseek)](https://deepseek.com)
+[![API](https://img.shields.io/badge/API-OpenAI%20Compatible-10A37F?style=flat-square&logo=openai)](https://platform.openai.com/docs/api-reference)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange?style=flat-square)]()
+
+![Social Preview](assets/social-preview.png)
 
 ---
 
@@ -85,21 +89,21 @@ print(response.choices[0].message.content)
 | LiveCodeBench | 74.3 | 72.1 | 70.8 |
 | **Price/M tok** | **$0.90** | $15.00 | $15.00 |
 
-**Same class. 1/17 the price.** Source: [Artificial Analysis](https://artificialanalysis.ai)
+**Same class. 1/17th the price.** Source: [Artificial Analysis](https://artificialanalysis.ai)
 
 ---
 
-## 🚀 Get Early Access — Join the Waitlist
+## 🚀 Get Early Access
 
-We're launching soon. First 50 signups get **launch pricing locked in forever**.
+We're launching in test mode soon. First 50 signups get **launch pricing locked in forever**.
 
-### Two ways to join:
+### Three ways to join:
 
-📧 **Email:** [deepseekapi@proton.me](mailto:deepseekapi@proton.me?subject=Waitlist%3A%20Early%20Access&body=Please%20add%20me%20to%20the%20waitlist.%20I%27m%20interested%20in%3A%0A-%20Plan%3A%20%5BStarter%20%2F%20Builder%20%2F%20Launch%5D%0A-%20Use%20case%3A%20%5Bbrief%20description%5D)
+1. 📧 **Email** → [deepseekapi@proton.me](mailto:deepseekapi@proton.me?subject=Waitlist%3A%20Early%20Access&body=Plan%3A%20%5BStarter%20%2F%20Builder%20%2F%20Launch%5D%0AUse%20case%3A%20%5Bbrief%20description%5D)
 
-⭐ **Star this repo** to get notified when we launch
+2. 🐛 **GitHub Issues** → [Open a waitlist issue](https://github.com/ys666888-6688/deepseek-api/issues/new?template=waitlist.yml)
 
-We reply within 24 hours with a private checkout link. No spam. One email.
+3. ⭐ **Star this repo** to get notified when we launch
 
 ---
 
@@ -123,26 +127,41 @@ You → api.deepseekapi.com/v1 (EU Frankfurt)
 
 ## FAQ
 
-**Q: Is this official DeepSeek?**
-A: No — we're an independent API provider. We purchase DeepSeek API access and resell it to developers who can't access it directly. Think of it like buying AWS credits from a reseller.
+<details>
+<summary><b>Is this official DeepSeek?</b></summary>
+No — we're an independent API provider. We purchase DeepSeek API access and resell it to developers who can't access it directly. Think of it like buying AWS credits from a reseller.
+</details>
 
-**Q: What if DeepSeek goes down?**
-A: We monitor DeepSeek's API status and have fallback routing. Your API key works as long as our service is up.
+<details>
+<summary><b>What if DeepSeek goes down?</b></summary>
+We monitor DeepSeek's API status and have fallback routing. Your API key works as long as our service is up.
+</details>
 
-**Q: Can I use this in production?**
-A: Absolutely. The Launch plan is designed for production workloads.
+<details>
+<summary><b>Can I use this in production?</b></summary>
+Absolutely. The Launch plan ($79/120M tokens) is designed for production workloads.
+</details>
 
-**Q: Refund policy?**
-A: 14-day money-back guarantee. Unused tokens fully refunded.
+<details>
+<summary><b>Refund policy?</b></summary>
+14-day money-back guarantee. Unused tokens fully refunded, no questions asked.
+</details>
 
-**Q: What payment methods do you accept?**
-A: Card (Visa/Mastercard) and PayPal. Processed securely through Lemon Squeezy.
+<details>
+<summary><b>What payment methods?</b></summary>
+Card (Visa/Mastercard) and PayPal. Processed securely through Lemon Squeezy.
+</details>
+
+<details>
+<summary><b>Can I use the OpenAI Python SDK?</b></summary>
+Yes — just change `base_url` to our endpoint. Works with LangChain, LiteLLM, and any OpenAI-compatible library.
+</details>
 
 ---
 
 ## Status
 
-🟡 **Coming Soon** — [Join the waitlist](mailto:deepseekapi@proton.me?subject=Waitlist%3A%20Early%20Access&body=Please%20add%20me%20to%20the%20waitlist.%0A%0APlan%3A%20%5BStarter%20%2F%20Builder%20%2F%20Launch%5D%0AUse%20case%3A%20%5Bbrief%20description%5D) above for early access.
+🟡 **Coming Soon** — [Join the waitlist](https://github.com/ys666888-6688/deepseek-api/issues/new?template=waitlist.yml) for early access.
 
 ---
 
